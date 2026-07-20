@@ -23,7 +23,9 @@
     --color-alerts: #BF360C;    
     --color-calc: #2E7D32;      
     --color-numbers: #F9A825;
-    --color-github: #24292E; 
+    --color-github: #24292E;
+    --color-treasury: #00796B;
+    --color-payroll: #6A1B9A;
 
     --prayer-text: #627273;
     --prayer-bg: #EEF3F2;
@@ -299,8 +301,12 @@
   .card-calc .icon-wrapper { background: #D5F5E3; color: var(--color-calc); }
   .card-numbers::before { background: var(--color-numbers); } 
   .card-numbers .icon-wrapper { background: #FEF9E7; color: #F57F17; }
-  .card-github::before { background: var(--color-github); } 
+  .card-github::before { background: var(--color-github); }
   .card-github .icon-wrapper { background: #EBEDEF; color: var(--color-github); }
+  .card-treasury::before { background: var(--color-treasury); }
+  .card-treasury .icon-wrapper { background: #D3EFEC; color: var(--color-treasury); }
+  .card-payroll::before { background: var(--color-payroll); }
+  .card-payroll .icon-wrapper { background: #EDDCF5; color: var(--color-payroll); }
 
   [data-theme="dark"] .card-stock .icon-wrapper { background: #3a2a1a; }
   [data-theme="dark"] .card-accounts .icon-wrapper { background: #2a3a4a; color: #5dade2; }
@@ -308,6 +314,8 @@
   [data-theme="dark"] .card-calc .icon-wrapper { background: #1a3a2a; }
   [data-theme="dark"] .card-numbers .icon-wrapper { background: #3a3a1a; }
   [data-theme="dark"] .card-github .icon-wrapper { background: #2a2a2a; color: #fff; }
+  [data-theme="dark"] .card-treasury .icon-wrapper { background: #1a3a37; color: #4dd0c4; }
+  [data-theme="dark"] .card-payroll .icon-wrapper { background: #3a1a45; color: #d896f0; }
 
   .icon-wrapper { width: 38px; height: 38px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 18px; }
   .portal-card h2 { font-size: 13.5px; font-weight: 900; }
@@ -432,6 +440,20 @@
         <h2>الحسابات - أرقامي</h2>
         <p>تسجيل القيود المحاسبية، الرواتب، الأرباح والميزانية التشغيلية.</p>
         <div class="action-btn" style="background: var(--color-accounts);"><span>دخول</span></div>
+      </a>
+
+      <a href="https://cash-register-app-b43fd.web.app/cashregister.html" class="portal-card card-treasury">
+        <div class="icon-wrapper">🏦</div>
+        <h2>برنامج الخزينة</h2>
+        <p>متابعة حركة الخزينة اليومية، الإيداعات والسحوبات وأرصدة الفروع.</p>
+        <div class="action-btn" style="background: var(--color-treasury);"><span>دخول</span></div>
+      </a>
+
+      <a href="https://rwateb-kebabji-foundation.web.app/payroll.html" class="portal-card card-payroll">
+        <div class="icon-wrapper">💵</div>
+        <h2>برنامج الرواتب</h2>
+        <p>احتساب وصرف رواتب الموظفين ومتابعة السلف والاستحقاقات الشهرية.</p>
+        <div class="action-btn" style="background: var(--color-payroll);"><span>دخول</span></div>
       </a>
 
       <a href="https://abo-shefaa.vercel.app/" class="portal-card card-alerts">
