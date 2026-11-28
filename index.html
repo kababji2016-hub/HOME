@@ -21,7 +21,8 @@
     --color-stock: #D35400;      
     --color-accounts: #2C3E50;  
     --color-alerts: #BF360C;    
-    --color-calc: #2E7D32;      
+    --color-calc: #2E7D32;
+    --color-maint: #00695C;      
     --color-numbers: #F9A825;
     --color-github: #24292E;
     --color-treasury: #00796B;
@@ -297,6 +298,8 @@
   .card-accounts .icon-wrapper { background: #EAEDED; color: var(--color-accounts); }
   .card-alerts::before { background: var(--color-alerts); } 
   .card-alerts .icon-wrapper { background: #FFCCBC; color: #BF360C; }
+  .card-maint::before { background: var(--color-maint); }
+  .card-maint .icon-wrapper { background: #B2DFDB; color: var(--color-maint); }
   .card-calc::before { background: var(--color-calc); } 
   .card-calc .icon-wrapper { background: #D5F5E3; color: var(--color-calc); }
   .card-numbers::before { background: var(--color-numbers); } 
@@ -311,6 +314,7 @@
   [data-theme="dark"] .card-stock .icon-wrapper { background: #3a2a1a; }
   [data-theme="dark"] .card-accounts .icon-wrapper { background: #2a3a4a; color: #5dade2; }
   [data-theme="dark"] .card-alerts .icon-wrapper { background: #4a2a2a; color: #ff6b6b; }
+  [data-theme="dark"] .card-maint .icon-wrapper { background: #133a36; color: #4db6ac; }
   [data-theme="dark"] .card-calc .icon-wrapper { background: #1a3a2a; }
   [data-theme="dark"] .card-numbers .icon-wrapper { background: #3a3a1a; }
   [data-theme="dark"] .card-github .icon-wrapper { background: #2a2a2a; color: #fff; }
@@ -461,6 +465,13 @@
         <h2>تنبيهات الوثائق</h2>
         <p>مراقبة صلاحيات الإقامات، التراخيص البلديّة، والتأمين الطبي تفادياً للمخالفات.</p>
         <div class="action-btn" style="background: var(--color-alerts);"><span>دخول</span></div>
+      </a>
+
+      <a href="https://all-beige-zeta.vercel.app/#/maint" class="portal-card card-maint">
+        <div class="icon-wrapper">🛠️</div>
+        <h2>برنامج الصيانة</h2>
+        <p>سجل صيانة السيارات والمعدات والمكيفات، قطع الغيار والضمان وتكاليف كل فرع.</p>
+        <div class="action-btn" style="background: var(--color-maint);"><span>دخول</span></div>
       </a>
 
       <a href="https://kababji-seven.vercel.app/" class="portal-card card-calc">
